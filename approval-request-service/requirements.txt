@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pymongo
+pydantic
+python-dotenv
+requests
+grpcio
+grpcio-tools
